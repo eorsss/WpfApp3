@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|C:\\Users\\Ors\\source\\repos\\WpfApp3\\wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|c:\\users\\ors\\source\\repos\\wpfapp3\\wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|c:\\users\\ors\\source\\repos\\wpfapp3\\wpfapp3\\useruc.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\useruc.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|c:\\users\\ors\\source\\repos\\wpfapp3\\wpfapp3\\addnewmodelpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\addnewmodelpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|c:\\users\\ors\\source\\repos\\wpfapp3\\wpfapp3\\jsonmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\jsonmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|c:\\users\\ors\\source\\repos\\wpfapp3\\wpfapp3\\addnewmodelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\addnewmodelpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|c:\\users\\ors\\source\\repos\\wpfapp3\\wpfapp3\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05AC5A74-7FF4-4A03-8CDF-6E0998BE92A0}|WpfApp3\\WpfApp3.csproj|solutionrelative:wpfapp3\\model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddNewModelPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\AddNewModelPage.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\AddNewModelPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\AddNewModelPage.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\AddNewModelPage.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:32:12.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddNewModelPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\AddNewModelPage.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\AddNewModelPage.xaml",
+              "ToolTip": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\AddNewModelPage.xaml",
+              "RelativeToolTip": "WpfApp3\\AddNewModelPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-04T11:31:42.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserUC.xaml",
+              "DocumentMoniker": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\UserUC.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\UserUC.xaml",
+              "ToolTip": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\UserUC.xaml",
+              "RelativeToolTip": "WpfApp3\\UserUC.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-04T11:16:06.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model.cs",
+              "DocumentMoniker": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\Model.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\Model.cs",
+              "ToolTip": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\Model.cs",
+              "RelativeToolTip": "WpfApp3\\Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:12:40.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JsonModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\JsonModel.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\JsonModel.cs",
+              "ToolTip": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\JsonModel.cs",
+              "RelativeToolTip": "WpfApp3\\JsonModel.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:12:07.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-04T11:10:59.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp3\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Ors\\source\\repos\\WpfApp3\\WpfApp3\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp3\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:10:59.398Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 238,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
